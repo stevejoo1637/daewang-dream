@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>대왕의 꿈 — 소설로 다시 읽기</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700;900&family=Nanum+Myeongjo:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <button id="menuBtn" class="menu-btn" aria-label="회차 목록">☰</button>
+    <h1 class="brand">
+      <span class="brand-han">大王의 꿈</span>
+      <span class="brand-sub">소설로 다시 읽는 신라 — 김춘추와 김유신</span>
+    </h1>
+    <div class="topbar-spacer"></div>
+  </div>
+  <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+</header>
+
+<aside id="sidebar" class="sidebar">
+  <div class="sidebar-head">
+    <h2>회차 목록</h2>
+    <button id="closeBtn" class="close-btn" aria-label="닫기">×</button>
+  </div>
+  <ol id="episodeList" class="episode-list"></ol>
+  <div class="sidebar-foot">
+    <small>※ 본 콘텐츠는 실제 드라마 회차의 직접 정리가 아니며, 역사적 사실(삼국사기·삼국유사)을 바탕으로 사극 풍으로 재구성한 픽션입니다.</small>
+  </div>
+</aside>
+<div id="overlay" class="overlay"></div>
+
+<main id="reader" class="reader">
+  <article id="article" class="article"></article>
+
+  <nav class="nav-controls">
+    <button id="prevBtn" class="nav-btn">◀ 이전 회차</button>
+    <span id="pageIndicator" class="page-indicator"></span>
+    <button id="nextBtn" class="nav-btn">다음 회차 ▶</button>
+  </nav>
+</main>
+
+<footer class="bottombar">
+  <small>© 대왕의 꿈 — 소설판 재구성 · 역사적 사실 기반의 창작 텍스트</small>
+</footer>
+
+<script src="episodes.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
